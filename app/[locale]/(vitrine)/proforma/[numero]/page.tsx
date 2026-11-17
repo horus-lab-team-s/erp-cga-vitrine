@@ -271,6 +271,15 @@ export default async function PageProforma({
                   ? "Le cabinet a commencé à traiter votre dossier. Réglez le reste quand vous le pouvez, en une ou plusieurs fois."
                   : "Vous avez accepté cette proposition. Vous pouvez la régler en une ou plusieurs fois."}
               </p>
+              {/* 17 novembre 2026 : quand le dossier démarre, et ce que chaque versement envoie. */}
+              {!lecture.engage && lecture.seuil && (
+                <p className="proforma__texte">
+                  Le cabinet démarre votre dossier dès que <strong>{francs(lecture.seuil)}</strong> sont
+                  versés{lecture.seuil_pourcent ? ` (${lecture.seuil_pourcent} % du total)` : ""}. Vous
+                  pouvez verser cette somme en une fois, ou en plusieurs tranches. Chaque versement vous
+                  envoie un reçu par courriel.
+                </p>
+              )}
               {lecture.reglable_en_ligne && (
                 <PaiementEnLigne
                   numero={lecture.numero}

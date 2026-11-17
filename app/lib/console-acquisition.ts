@@ -206,6 +206,9 @@ export type ProformaConsultee = {
   paye?: string;
   reste?: string | null;
   engage?: boolean;
+  /** 17 novembre 2026 : le seuil de démarrage (montant et pourcentage du total). */
+  seuil?: string | null;
+  seuil_pourcent?: number | null;
   /**
    * 9 novembre 2026 : l'en-tête et le pied du document, lus au référentiel du serveur
    * (`cabinet/identite_des_documents.yaml`) : la page porte la même identité que le PDF.
