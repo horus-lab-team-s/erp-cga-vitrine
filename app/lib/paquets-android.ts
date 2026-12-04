@@ -4,7 +4,7 @@
 export type RoleDuPaquet = "arm64" | "armv7" | "universel";
 
 export const PAQUETS_ANDROID: readonly { fichier: string; role: RoleDuPaquet; octets: number; sha256: string }[] = [
-  { fichier: "cga-brcg-arm64.apk", role: "arm64", octets: 20861186, sha256: "9adbb274c14becb276e2624fd0ce2dbdb8b2586d9499610471bb730dd519ef05" },
-  { fichier: "cga-brcg-armv7.apk", role: "armv7", octets: 18688300, sha256: "dfe9a0e1165d96ef5d3d4873e39d1313f78edb2a8575172e92655b40e9b8d829" },
-  { fichier: "cga-brcg.apk", role: "universel", octets: 58366217, sha256: "dc2c2efb5a82f22d9fb86a39055ff3e1ebda6ebc7c1adb6fed15d61bb1af6d84" },
+  { fichier: "cga-brcg-arm64.apk", role: "arm64", octets: 20886919, sha256: "b54b03c95853753c2825e36296d55c009d4c555dbdef0cd586eda8269ff6c9dd" },
+  { fichier: "cga-brcg-armv7.apk", role: "armv7", octets: 18648497, sha256: "047d1dfb58cc16942fc95e25fb2c1fb131fc8ffde4e86b89c5499270c80044b2" },
+  { fichier: "cga-brcg.apk", role: "universel", octets: 58391954, sha256: "3e50d3c66bcc79042c59e384e9f91937b275c4717f5df6e5098a0ccd432fe61d" },
 ];
