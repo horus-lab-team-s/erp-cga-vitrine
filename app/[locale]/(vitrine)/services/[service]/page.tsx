@@ -230,7 +230,8 @@ function Demande({ fiche }: { fiche: FicheService }) {
     <section className="section section--centre section--filigrane">
       <div className="bloc bloc--etroit">
         <FormulaireService
-          sujetInitial={t("titre")}
+          // 4 décembre 2026 : le nom du service (« Paie déléguée »), pas l'accroche de la page.
+          sujetInitial={t("kicker")}
           demarche={fiche.demarche}
           numeroWhatsapp={commun("cabinet.whatsapp").replace(/\D/g, "")}
         />
