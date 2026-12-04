@@ -965,7 +965,7 @@ export const ARTICLES: Article[] = [
         type: "encadre",
         titre: "Un centre agréé",
         texte:
-          "Agrément n° 00000048/MINFI/DGI du 28 janvier 2020. Présents à Douala (Akwa et Bercy), Yaoundé (Elig-Essono) et Bafoussam (quartier Haoussa).",
+          "Agrément n° 00000048/MINFI/DGI du 28 janvier 2020. Présents à Douala (Akwa et Bercy), Yaoundé (Poste centrale, montée Zoé) et Bafoussam (quartier Haoussa).",
       },
     ],
     appel: { texte: "Découvrir les formules d'adhésion", href: "/devenir-adherent" },

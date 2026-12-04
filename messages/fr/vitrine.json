@@ -55,7 +55,6 @@
       "adhesion": "Adhésion et suivi comptable",
       "paie": "Paie déléguée",
       "ponctuel": "Prestation ponctuelle",
-      "domiciliation": "Domiciliation commerciale",
       "formation": "Formation"
     }
   },
@@ -97,12 +96,6 @@
       "titre": "Prestations ponctuelles",
       "detail": "Déclaration statistique et fiscale, régularisation d'un exercice, assistance en cas de contrôle, business plan.",
       "prix": "dès 100 000 FCFA",
-      "action": "Demander un devis"
-    },
-    "domiciliation": {
-      "titre": "Domiciliation commerciale",
-      "detail": "Une adresse professionnelle à Douala, réception et réexpédition de votre courrier.",
-      "prix": "dès 180 000 FCFA par an",
       "action": "Demander un devis"
     },
     "paie": {
@@ -221,7 +214,6 @@
     "cabinetTitre": "Le CGA",
     "suiviComptable": "Suivi comptable",
     "declarationAnnuelle": "Déclaration annuelle",
-    "domiciliation": "Domiciliation",
     "notreHistoire": "Notre histoire",
     "notreEquipe": "Notre équipe",
     "nosPartenaires": "Nos partenaires",

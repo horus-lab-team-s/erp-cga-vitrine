@@ -77,7 +77,7 @@ function Devis({ devis }: { devis: import("@/app/lib/souscription").Devis }) {
           {devis.lignes.map((l) => (
             <div key={`${l.service}-${l.formule ?? ""}`} className="proforma__ligne">
               {/* ⚠️ LA CLÉ TECHNIQUE DE LA FORMULE NE S'IMPRIME PLUS.
-                  Le devis annonçait « Impôt libératoire (liberatoire) » : le
+                  Le devis annonçait « Impôt général synthétique (IGS) (liberatoire) » : le
                   libellé porte déjà la formule en toutes lettres, et la
                   parenthèse ajoutait la MÊME chose sous sa forme interne, sans
                   accent. Sur un document commercial que le client garde. */}

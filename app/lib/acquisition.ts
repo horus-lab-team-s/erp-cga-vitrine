@@ -34,7 +34,8 @@ export const DEMARCHES = [
   // barème. Voir `tests/test_paie_au_catalogue.py` au dépôt du serveur.
   "PAIE",
   "PONCTUEL",
-  "DOMICILIATION",
+  // DOMICILIATION retirée en décembre 2026 : le cabinet ne la propose plus,
+  // et le catalogue du serveur l'abandonne.
   "FORMATION",
 ] as const;
 

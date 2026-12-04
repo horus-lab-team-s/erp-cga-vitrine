@@ -67,8 +67,6 @@
     "allerPlusLoin": "Would you like to go further?",
     "optSuivi": "Accounting and tax service, 12 months",
     "optSuiviDetail": "Bookkeeping, returns, document checks, membership of the approved centre",
-    "optDom": "Registered address, 12 months",
-    "optDomDetail": "Professional address, mail handling and forwarding",
     "votreEstimation": "Your estimate",
     "fraisOfficiels": "Official fees advanced",
     "nosHonoraires": "Our fees",
@@ -101,8 +99,7 @@
       "rccmJournal": "Trade register, gazette and stamps",
       "notaire": "Notarised deed and contributions auditor",
       "majorationAssocies": "Partners above the legal minimum",
-      "honorairesBase": "Drafting of articles and file preparation",
-      "domiciliation": "Registered address, 12 months"
+      "honorairesBase": "Drafting of articles and file preparation"
     },
     "formes": {
       "ETS": "Sole trader",
@@ -147,7 +144,7 @@
     ],
     "formules": [
       {
-        "nom": "Flat-rate tax",
+        "nom": "General synthetic tax (IGS)",
         "cible": "Turnover up to 50 million FCFA",
         "prix": "12,500",
         "unite": "FCFA per month",
@@ -373,8 +370,8 @@
       },
       {
         "ville": "Yaoundé",
-        "adresse": "Elig-Essono",
-        "detail": "Exact address to be confirmed by the firm",
+        "adresse": "Poste centrale, montée Zoé",
+        "detail": "Firm office · call +237 233 42 48 47",
         "photo": "/images/agences/yaounde.jpg"
       },
       {
@@ -545,63 +542,6 @@
       "tarifTitre": "Un devis ferme, jamais une fourchette",
       "tarifDetail": "Le montant dépend de la démarche et de l'état du dossier : reconstituer deux exercices n'a rien à voir avec un renouvellement d'attestation. Nous chiffrons après avoir vu les pièces, et le devis ne bouge plus une fois accepté.",
       "tarifAppel": "Décrivez-nous votre démarche : le devis vous revient sous 48 heures ouvrées."
-    },
-    "domiciliation": {
-      "kicker": "Domiciliation commerciale",
-      "titre": "Une adresse professionnelle, et quelqu'un derrière",
-      "detail": "Votre siège social à Douala, Yaoundé ou Bafoussam, avec réception du courrier et signalement des plis administratifs — parce qu'une adresse où personne ne relève le courrier ne vaut rien.",
-      "action": "Domicilier mon entreprise",
-      "prestationsKicker": "Ce qui est compris",
-      "prestationsTitre": "Douze mois, tout compris",
-      "prestations": [
-        "Une adresse commerciale utilisable comme siège social, opposable à l'administration",
-        "Le contrat de domiciliation, exigé au registre du commerce",
-        "La réception de votre courrier et de vos colis",
-        "Le signalement immédiat de tout pli administratif — impôts, CNPS, greffe, huissier",
-        "La réexpédition selon la fréquence que vous choisissez, ou la mise à disposition au bureau",
-        "L'usage de nos salles de réunion pour recevoir un client, sur réservation",
-        "Le renouvellement annuel, sans frais de dossier"
-      ],
-      "pourQuiKicker": "Pour qui",
-      "pourQuiTitre": "Trois cas de figure",
-      "pourQui": [
-        {
-          "titre": "L'entreprise qui se crée",
-          "detail": "Vous n'avez pas encore de local, ou vous ne voulez pas domicilier la société chez vous. La domiciliation lève l'obstacle sans engager un bail."
-        },
-        {
-          "titre": "L'activité sans bureau",
-          "detail": "Conseil, commerce, prestation de services : votre travail se fait chez le client. Il vous faut une adresse, pas des murs."
-        },
-        {
-          "titre": "L'entreprise venue d'ailleurs",
-          "detail": "Vous ouvrez au Cameroun depuis l'étranger ou depuis une autre région. Nous tenons l'adresse et relevons le courrier à votre place."
-        }
-      ],
-      "deroulementKicker": "Comment ça se passe",
-      "deroulementTitre": "De la signature à l'adresse utilisable",
-      "deroulement": [
-        {
-          "titre": "Vous choisissez la ville",
-          "detail": "Douala (Akwa ou Bercy), Yaoundé (Elig-Essono) ou Bafoussam (quartier Haoussa). L'adresse est celle de nos bureaux, pas une boîte postale."
-        },
-        {
-          "titre": "Nous établissons le contrat",
-          "detail": "C'est la pièce que le greffe exige pour inscrire le siège. Elle est prête sous 48 heures."
-        },
-        {
-          "titre": "L'adresse devient opposable",
-          "detail": "Vous l'utilisez sur vos statuts, vos factures et vos déclarations. Nous la confirmons à l'administration si elle le demande."
-        },
-        {
-          "titre": "Le courrier suit",
-          "detail": "Nous relevons, nous trions, et nous vous signalons tout de suite ce qui vient d'une administration. Le reste part selon la fréquence convenue."
-        }
-      ],
-      "tarifKicker": "Combien",
-      "tarifTitre": "180 000 FCFA pour douze mois",
-      "tarifDetail": "Tout compris : contrat, adresse, réception du courrier, signalement des plis administratifs et renouvellement sans frais de dossier. La réexpédition à l'étranger et l'usage prolongé des salles de réunion se facturent à part.",
-      "tarifAppel": "Souscrite en même temps que votre création, la domiciliation entre dans l'estimation en ligne."
     },
     "paie": {
       "kicker": "Paie déléguée",
@@ -895,7 +835,7 @@
           "titre": "Honoraires et paiement",
           "corps": [
             "Les honoraires sont ceux du devis accepté. Les frais officiels avancés par le cabinet pour le compte du client sont refacturés à l'euro près, sur justificatif.",
-            "Les abonnements de suivi comptable et de domiciliation se règlent selon la périodicité indiquée au devis."
+            "Les abonnements de suivi comptable se règlent selon la périodicité indiquée au devis."
           ]
         },
         {

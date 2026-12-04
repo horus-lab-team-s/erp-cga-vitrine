@@ -2,7 +2,7 @@ import { getTranslations, setRequestLocale } from "next-intl/server";
 import type { Metadata } from "next";
 
 import { DevisImprimable } from "@/app/components/vitrine/DevisImprimable";
-import { DOMICILIATION, FORMES, SUIVI_MENSUEL, estimer } from "@/app/lib/bareme-creation";
+import { FORMES, SUIVI_MENSUEL, estimer } from "@/app/lib/bareme-creation";
 
 /**
  * Le devis, sur sa propre page — partageable et imprimable.
@@ -74,10 +74,9 @@ export default async function PageDevis({
   const capital = Math.max(forme.capitalMin, entier(requete.capital, forme.capitalMin));
   const associes = Math.max(forme.associesMin, entier(requete.associes, forme.associesMin));
   const ville = requete.ville || "Douala";
-  const domiciliation = requete.domiciliation === "1";
   const suivi = requete.suivi === "1";
 
-  const estimation = estimer({ forme, capital, associes, ville, domiciliation });
+  const estimation = estimer({ forme, capital, associes, ville });
 
   return (
     <DevisImprimable
@@ -85,10 +84,8 @@ export default async function PageDevis({
       capital={capital}
       associes={associes}
       ville={ville}
-      domiciliation={domiciliation}
       suivi={suivi}
       estimation={estimation}
-      fraisDomiciliation={DOMICILIATION}
       suiviMensuel={SUIVI_MENSUEL}
     />
   );

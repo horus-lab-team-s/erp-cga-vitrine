@@ -16,10 +16,10 @@ import { FICHES_SERVICE, ficheParSlug, type FicheService } from "@/app/lib/servi
  * ─────────────────────────────────────────────────────────────────────────────
  * POURQUOI CETTE PAGE EXISTE
  *
- * Quatre entrées du méga-menu — prestations ponctuelles, domiciliation,
- * assistance juridique, conseil et audit — renvoyaient à la page Contact.
- * C'était une impasse : un visiteur qui clique sur « Domiciliation » veut savoir
- * ce que couvre la domiciliation, pas remplir un formulaire. On lui demandait de
+ * Plusieurs entrées du méga-menu (prestations ponctuelles, paie, assistance
+ * juridique, conseil et audit) renvoyaient à la page Contact.
+ * C'était une impasse : un visiteur qui clique sur « Conseil et audit » veut savoir
+ * ce que couvre la mission, pas remplir un formulaire. On lui demandait de
  * s'engager avant de lui avoir dit ce qu'on vendait.
  *
  * UN SEUL GABARIT POUR QUATRE FICHES

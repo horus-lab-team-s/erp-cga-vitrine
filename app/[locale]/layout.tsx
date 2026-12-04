@@ -66,8 +66,8 @@ export async function generateMetadata({
 /**
  * Ce que les moteurs lisent du cabinet lui-même (données structurées schema.org).
  *
- * ⚠️ Les seules adresses CONFIRMÉES : Akwa pour Douala. Yaoundé et Bafoussam portent leur
- * ville seule, tant que le cabinet n'a pas donné l'adresse précise.
+ * ⚠️ Adresses CONFIRMÉES : Akwa pour Douala, Poste centrale, montée Zoé pour Yaoundé.
+ * Bafoussam porte sa ville seule, tant que le cabinet n'a pas donné l'adresse précise.
  */
 function donneesDuCabinet() {
   return {
@@ -91,7 +91,7 @@ function donneesDuCabinet() {
     },
     areaServed: { "@type": "Country", name: "Cameroun" },
     department: [
-      { "@type": "AccountingService", name: "CGA Broad Range · Yaoundé", address: { "@type": "PostalAddress", addressLocality: "Yaoundé", addressCountry: "CM" } },
+      { "@type": "AccountingService", name: "CGA Broad Range · Yaoundé", address: { "@type": "PostalAddress", streetAddress: "Poste centrale, montée Zoé", addressLocality: "Yaoundé", addressCountry: "CM" } },
       { "@type": "AccountingService", name: "CGA Broad Range · Bafoussam", address: { "@type": "PostalAddress", addressLocality: "Bafoussam", addressCountry: "CM" } },
     ],
     sameAs: [

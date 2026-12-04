@@ -55,7 +55,6 @@
       "adhesion": "Membership and bookkeeping",
       "paie": "Paie déléguée",
       "ponctuel": "One-off service",
-      "domiciliation": "Registered address",
       "formation": "Training"
     }
   },
@@ -97,12 +96,6 @@
       "titre": "One-off services",
       "detail": "Annual statistical and tax return, catch-up on a past year, support during an audit, business plan.",
       "prix": "from 100,000 FCFA",
-      "action": "Request a quote"
-    },
-    "domiciliation": {
-      "titre": "Registered address",
-      "detail": "A professional address in Douala, with mail handling and forwarding.",
-      "prix": "from 180,000 FCFA per year",
       "action": "Request a quote"
     },
     "paie": {
@@ -221,7 +214,6 @@
     "cabinetTitre": "The CGA",
     "suiviComptable": "Bookkeeping",
     "declarationAnnuelle": "Annual return",
-    "domiciliation": "Registered office",
     "notreHistoire": "Our story",
     "notreEquipe": "Our team",
     "nosPartenaires": "Our partners",

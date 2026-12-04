@@ -47,13 +47,6 @@ export const SERVICES_VITRINE: ServiceVitrine[] = [
     accent: false,
   },
   {
-    cle: "domiciliation",
-    href: "/services/domiciliation",
-    icone: "domiciliation",
-    image: "/images/services/domiciliation.jpg",
-    accent: false,
-  },
-  {
     // Le premier des services connexes à exister vraiment de bout en bout :
     // code au catalogue, questionnaire, barème. Voir `tests/test_paie_au_catalogue.py`
     // au dépôt du serveur, qui interdit qu'une de ces trois pièces disparaisse.
@@ -93,9 +86,9 @@ export const SERVICES_VITRINE: ServiceVitrine[] = [
  * ─────────────────────────────────────────────────────────────────────────────
  * POURQUOI CES FICHES EXISTENT
  *
- * Quatre entrées du méga-menu renvoyaient à la page Contact. C'était une
- * impasse : un visiteur qui clique sur « Domiciliation » veut savoir ce que
- * couvre la domiciliation, pas remplir un formulaire. On lui demandait de
+ * Plusieurs entrées du méga-menu renvoyaient à la page Contact. C'était une
+ * impasse : un visiteur qui clique sur « Paie déléguée » veut savoir ce que
+ * couvre la paie, pas remplir un formulaire. On lui demandait de
  * s'engager avant de lui avoir dit ce qu'on vendait.
  *
  * Trois services gardent leur page propre, plus riche qu'une fiche : la création
@@ -115,19 +108,12 @@ export const FICHES_SERVICE = [
     images: ["/images/services/prestations-ponctuelles.jpg", "/images/pages/contact-a.jpg"],
   },
   {
-    slug: "domiciliation",
-    cle: "domiciliation",
-    demarche: "DOMICILIATION",
-    icone: "domiciliation",
-    images: ["/images/services/domiciliation.jpg", "/images/agences/douala.jpg"],
-  },
-  {
     slug: "paie",
     cle: "paie",
     demarche: "PAIE",
     icone: "paie",
     // ⚠️ AUCUNE PHOTOGRAPHIE PROPRE À LA PAIE N'EXISTE SUR LE DISQUE.
-    // Deux fiches sur quatre réemploient déjà une image de page faute de mieux.
+    // Plusieurs fiches réemploient déjà une image de page faute de mieux.
     // Le cabinet doit fournir la sienne ; d'ici là, celles-ci ne racontent rien
     // de faux, elles ne racontent simplement rien de particulier.
     images: ["/images/pages/cabinet-b.jpg", "/images/heros/reunion-equipe.jpg"],

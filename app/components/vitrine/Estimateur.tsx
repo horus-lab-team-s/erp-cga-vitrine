@@ -5,7 +5,6 @@ import { useSearchParams } from "next/navigation";
 import { useState } from "react";
 
 import {
-  DOMICILIATION,
   FORMES,
   VILLES,
   VILLES_GUICHET,
@@ -53,7 +52,6 @@ export function Estimateur() {
   const [associesTexte, setAssociesTexte] = useState("");
   const [ville, setVille] = useState("Douala");
   const [suivi, setSuivi] = useState(true);
-  const [domiciliation, setDomiciliation] = useState(false);
 
   const forme = FORMES.find((f) => f.code === codeForme) ?? FORMES[2];
   const capitalApplicable = forme.capitalMin > 0;
@@ -81,7 +79,6 @@ export function Estimateur() {
     capital: capitalRetenu,
     associes: associesRetenu,
     ville,
-    domiciliation,
   });
 
   const numero = commun("cabinet.whatsapp").replace(/\D/g, "");
@@ -97,7 +94,6 @@ export function Estimateur() {
     capital: String(capitalRetenu),
     associes: String(associesRetenu),
     ville,
-    domiciliation: domiciliation ? "1" : "0",
     suivi: suivi ? "1" : "0",
   }).toString();
 
@@ -252,13 +248,6 @@ export function Estimateur() {
             detail={t("optSuiviDetail")}
             montant={t("parMois")}
           />
-          <Option
-            actif={domiciliation}
-            onBascule={() => setDomiciliation((d) => !d)}
-            titre={t("optDom")}
-            detail={t("optDomDetail")}
-            montant={montantFcfa(DOMICILIATION)}
-          />
         </div>
       </div>
 
@@ -296,9 +285,6 @@ export function Estimateur() {
               libelle={t("lignes.majorationAssocies")}
               montant={estimation.majorationAssocies}
             />
-          )}
-          {estimation.domiciliation > 0 && (
-            <LigneMontant libelle={t("lignes.domiciliation")} montant={estimation.domiciliation} />
           )}
         </Bloc>
 

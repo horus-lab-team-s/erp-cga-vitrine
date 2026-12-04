@@ -113,11 +113,8 @@ export function PiedVitrine() {
               <li>
                 <Link href="/devenir-adherent#formules">{t("declarationAnnuelle")}</Link>
               </li>
-              {/* La domiciliation a désormais sa fiche : elle renvoyait vers
-                  Contact du temps où elle n'en avait pas. */}
-              <li>
-                <Link href="/services/domiciliation">{t("domiciliation")}</Link>
-              </li>
+              {/* La domiciliation commerciale n'est plus proposée par le
+                  cabinet (décembre 2026) : son lien a été retiré. */}
               <li>
                 <Link href="/formations">{nav("formations")}</Link>
               </li>

@@ -87,7 +87,16 @@ function tarifDuJour(tarifs: Tarif[], jour: string): Tarif | undefined {
   return tarifs.find((t) => t.du <= jour && (t.au === null || jour < t.au));
 }
 
-function Catalogue({ services, jour, choisi }: { services: Service[]; jour: string; choisi?: string }) {
+/**
+ * Services que le cabinet ne propose plus, écartés même si le catalogue du
+ * serveur les renvoie encore. La domiciliation commerciale a été abandonnée en
+ * décembre 2026 : tant que le serveur déployé la sert, le site ne doit pas
+ * l'afficher ni la laisser souscrire.
+ */
+const SERVICES_RETIRES = new Set(["DOMICILIATION"]);
+
+function Catalogue({ services: tous, jour, choisi }: { services: Service[]; jour: string; choisi?: string }) {
+  const services = tous.filter((s) => !SERVICES_RETIRES.has(s.code));
   const enLigne = services.filter((s) => s.souscriptible_en_ligne);
   const surEtude = services.filter((s) => !s.souscriptible_en_ligne);
   return (

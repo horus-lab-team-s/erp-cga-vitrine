@@ -150,8 +150,6 @@ export const VILLES = [
 const TAUX_CAPITAL = 0.004;
 /** Honoraires par associé au-delà du minimum légal de la forme. */
 const PAR_ASSOCIE_SUPPLEMENTAIRE = 15_000;
-/** Domiciliation commerciale, douze mois. */
-export const DOMICILIATION = 180_000;
 /** Suivi comptable et fiscal, par mois. */
 export const SUIVI_MENSUEL = 12_500;
 
@@ -159,7 +157,6 @@ export type Estimation = {
   detailOfficiels: { cle: string; montant: number }[];
   majorationCapital: number;
   majorationAssocies: number;
-  domiciliation: number;
   honorairesBase: number;
   totalOfficiels: number;
   totalHonoraires: number;
@@ -173,9 +170,8 @@ export function estimer(entree: {
   capital: number;
   associes: number;
   ville: string;
-  domiciliation: boolean;
 }): Estimation {
-  const { forme, capital, associes, ville, domiciliation } = entree;
+  const { forme, capital, associes, ville } = entree;
 
   // Arrondi aux 500 FCFA supérieurs, comme au dessin : les droits ne se
   // liquident pas au franc près.
@@ -191,15 +187,13 @@ export function estimer(entree: {
   }));
 
   const totalOfficiels = detailOfficiels.reduce((somme, l) => somme + l.montant, 0);
-  const fraisDomiciliation = domiciliation ? DOMICILIATION : 0;
-  const totalHonoraires = forme.honoraires + majorationAssocies + fraisDomiciliation;
+  const totalHonoraires = forme.honoraires + majorationAssocies;
   const total = totalOfficiels + totalHonoraires;
 
   return {
     detailOfficiels,
     majorationCapital,
     majorationAssocies,
-    domiciliation: fraisDomiciliation,
     honorairesBase: forme.honoraires,
     totalOfficiels,
     totalHonoraires,

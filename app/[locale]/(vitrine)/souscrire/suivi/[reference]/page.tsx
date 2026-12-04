@@ -84,7 +84,7 @@ async function Suivi({ souscription: s }: { souscription: Souscription }) {
       <p style={{ color: "#4f5b60", marginTop: 0 }}>
         {/* ⚠️ Même correction que sur le devis : le libellé porte déjà la
             formule en toutes lettres, et la parenthèse la redisait sous sa
-            forme interne, sans accent — « Impôt libératoire (liberatoire) ».
+            forme interne, sans accent — « Impôt général synthétique (IGS) (liberatoire) ».
             Ici c'est plus grave que sur le devis : c'est la page que le client
             rouvre chaque fois qu'il veut savoir où en est son dossier. */}
         {s.libelle} · engagée le {dateCourte(s.engagee_le.slice(0, 10))} ·{" "}

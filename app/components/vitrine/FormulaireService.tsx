@@ -30,7 +30,7 @@ import { ChoixDuCreneau } from "./ChoixDuCreneau";
  * modifiable, parce qu'on se trompe de page et qu'il serait absurde de renvoyer
  * quelqu'un en arrière pour cela.
  *
- * `sujetInitial` porte le libellé exact — « Domiciliation commerciale », mais
+ * `sujetInitial` porte le libellé exact — « Paie déléguée », mais
  * aussi bien « Formation : clôture et DSF » ou « Formule Sérénité ». Le même
  * composant sert donc les fiches de service, la page Formations et la page
  * Adhérent, chacune passant son propre intitulé.
@@ -101,7 +101,7 @@ export function FormulaireService({
    * Les formes juridiques à proposer, si le service en demande une.
    *
    * Absent partout ailleurs, et c'est voulu : demander « SARL ou SAS ? » à qui
-   * veut une domiciliation ou une formation n'a pas de sens, et un champ qui ne
+   * veut une paie déléguée ou une formation n'a pas de sens, et un champ qui ne
    * concerne pas le lecteur est un champ qu'il remplit au hasard.
    */
   formes?: readonly string[];

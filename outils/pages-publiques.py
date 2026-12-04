@@ -13,7 +13,7 @@ PAGES = [
     "/", "/le-cabinet", "/devenir-adherent", "/formations", "/estimation",
     "/creer-mon-entreprise", "/blog", "/contact", "/souscrire",
     "/mentions-legales", "/conditions-generales", "/confidentialite",
-    "/services/prestations-ponctuelles", "/services/domiciliation",
+    "/services/prestations-ponctuelles", "/services/paie",
     "/services/assistance-juridique", "/services/conseil-et-audit",
     "/blog/a-qui-s-applique-l-igs",
 ]
