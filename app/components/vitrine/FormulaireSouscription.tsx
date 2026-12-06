@@ -105,9 +105,13 @@ export function FormulaireSouscription({ services, choisi }: { services: Service
             <input
               name="niu"
               required
-              minLength={10}
-              pattern="[A-Za-z0-9 ]{10,}"
-              title="Au moins dix lettres et chiffres, tels qu'ils figurent sur votre carte de contribuable"
+              minLength={14}
+              /* 21 novembre 2026 : la forme exacte du référentiel (FORMAT_NIU), que le serveur
+                 exige aussi. « Au moins dix caractères » laissait passer un NIU faux, sur
+                 lequel l'accès s'ouvrait puis l'inscription au portefeuille butait. */
+              pattern="\s*[A-Za-z]\s*([0-9]\s*){12}[A-Za-z]\s*"
+              placeholder="M112600090017R"
+              title="Une lettre, douze chiffres, une lettre, tels qu'ils figurent sur votre carte de contribuable (exemple : M112600090017R)"
               autoCapitalize="characters"
               style={champ}
             />

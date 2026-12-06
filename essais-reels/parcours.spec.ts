@@ -30,7 +30,7 @@ test.describe("Les pages publiques", () => {
     ["/estimation", "Combien va me coûter"],
     ["/souscrire", "Souscrire en ligne"],
     ["/blog", "Ce qui change"],
-    ["/services/domiciliation", "adresse professionnelle"],
+    ["/services/paie", "Vos bulletins sortent à date"],
     ["/contact", "Contactez-nous"],
     ["/le-cabinet", ""],
     ["/devenir-adherent", ""],

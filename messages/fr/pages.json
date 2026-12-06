@@ -8,9 +8,9 @@
     "piecesNote": "Vous les photographierez depuis votre téléphone une fois votre compte créé. Inutile de les préparer avant de souscrire.",
     "pieces": [
       "Une pièce d'identité en cours de validité pour chaque associé et pour le gérant.",
-      "Un justificatif de domicile de moins de trois mois pour le siège social.",
+      "L'adresse précise du futur siège (quartier, rue, repère) : le bail se signera au nom de la société, une fois celle-ci créée.",
       "Trois propositions de dénomination sociale, par ordre de préférence.",
-      "Le plan de localisation du siège, ou le contrat de bail s'il en existe un.",
+      "Le plan de localisation du futur siège, et vos statuts ou un projet de statuts si vous en avez déjà : sinon, le cabinet les rédige.",
       "Un extrait de casier judiciaire du gérant, daté de moins de trois mois."
     ],
     "faqKicker": "Questions fréquentes",
@@ -67,8 +67,6 @@
     "allerPlusLoin": "Voulez-vous aller plus loin ?",
     "optSuivi": "Suivi comptable et fiscal, 12 mois",
     "optSuiviDetail": "Tenue des comptes, déclarations, contrôle des pièces, adhésion au centre agréé",
-    "optDom": "Domiciliation commerciale, 12 mois",
-    "optDomDetail": "Adresse professionnelle, réception et réexpédition du courrier",
     "votreEstimation": "Votre estimation",
     "fraisOfficiels": "Frais officiels avancés",
     "nosHonoraires": "Nos honoraires",
@@ -77,7 +75,7 @@
     "suiviComptable": "Suivi comptable",
     "souscrire": "Souscrire en ligne",
     "devisWhatsapp": "Recevoir ce devis par WhatsApp",
-    "note": "Estimation indicative fondée sur les tarifs officiels en vigueur. Le devis définitif vous est confirmé après examen de votre projet, sans frais de dossier.",
+    "note": "Estimation indicative fondée sur les tarifs officiels en vigueur. Le devis définitif vous est confirmé après examen de votre projet. Des frais de traitement de dossier peuvent être demandés à l'envoi de votre demande : ils sont déduits du montant final.",
     "semaines": "semaines",
     "nonRetenu": "non retenu",
     "parMois": "12 500 FCFA par mois",
@@ -91,7 +89,7 @@
     "devisImprimer": "Imprimer ou enregistrer en PDF",
     "devisRetour": "Revenir à l'estimateur",
     "devisSuiviNote": "Cet abonnement se règle mensuellement : il n'entre pas dans le total à régler à la création.",
-    "devisAvertissement": "⚠️ Ce document est une estimation, non une facture, et n'engage pas le cabinet. Les frais officiels dépendent du dossier réel et le barème peut évoluer. Le devis définitif vous est confirmé après examen de votre projet, sans frais de dossier.",
+    "devisAvertissement": "⚠️ Ce document est une estimation, non une facture, et n'engage pas le cabinet. Les frais officiels dépendent du dossier réel et le barème peut évoluer. Le devis définitif vous est confirmé après examen de votre projet. Des frais de traitement de dossier peuvent être demandés à l'envoi de votre demande : ils sont déduits du montant final.",
     "devisPied": "CGA Broad Range Consulting Group — Douala, Yaoundé, Bafoussam. Contactez-nous pour transformer cette estimation en devis ferme.",
     "lignes": {
       "cfce": "Caisse du guichet unique (CFCE)",
@@ -101,8 +99,7 @@
       "rccmJournal": "RCCM, journal officiel et timbres",
       "notaire": "Acte notarié et commissaire aux apports",
       "majorationAssocies": "Associés au-delà du minimum légal",
-      "honorairesBase": "Rédaction des statuts et montage du dossier",
-      "domiciliation": "Domiciliation commerciale, 12 mois"
+      "honorairesBase": "Rédaction des statuts et montage du dossier"
     },
     "formes": {
       "ETS": "Établissement",
@@ -147,7 +144,7 @@
     ],
     "formules": [
       {
-        "nom": "Impôt libératoire",
+        "nom": "Impôt général synthétique (IGS)",
         "cible": "Chiffre d'affaires jusqu'à 50 millions FCFA",
         "prix": "12 500",
         "unite": "FCFA par mois",
@@ -373,8 +370,8 @@
       },
       {
         "ville": "Yaoundé",
-        "adresse": "Elig-Essono",
-        "detail": "Adresse précise à confirmer par le cabinet",
+        "adresse": "Poste centrale, montée Zoé",
+        "detail": "Bureau du cabinet · appelez le +237 233 42 48 47",
         "photo": "/images/agences/yaounde.jpg"
       },
       {
@@ -545,63 +542,6 @@
       "tarifTitre": "Un devis ferme, jamais une fourchette",
       "tarifDetail": "Le montant dépend de la démarche et de l'état du dossier : reconstituer deux exercices n'a rien à voir avec un renouvellement d'attestation. Nous chiffrons après avoir vu les pièces, et le devis ne bouge plus une fois accepté.",
       "tarifAppel": "Décrivez-nous votre démarche : le devis vous revient sous 48 heures ouvrées."
-    },
-    "domiciliation": {
-      "kicker": "Domiciliation commerciale",
-      "titre": "Une adresse professionnelle, et quelqu'un derrière",
-      "detail": "Votre siège social à Douala, Yaoundé ou Bafoussam, avec réception du courrier et signalement des plis administratifs — parce qu'une adresse où personne ne relève le courrier ne vaut rien.",
-      "action": "Domicilier mon entreprise",
-      "prestationsKicker": "Ce qui est compris",
-      "prestationsTitre": "Douze mois, tout compris",
-      "prestations": [
-        "Une adresse commerciale utilisable comme siège social, opposable à l'administration",
-        "Le contrat de domiciliation, exigé au registre du commerce",
-        "La réception de votre courrier et de vos colis",
-        "Le signalement immédiat de tout pli administratif — impôts, CNPS, greffe, huissier",
-        "La réexpédition selon la fréquence que vous choisissez, ou la mise à disposition au bureau",
-        "L'usage de nos salles de réunion pour recevoir un client, sur réservation",
-        "Le renouvellement annuel, sans frais de dossier"
-      ],
-      "pourQuiKicker": "Pour qui",
-      "pourQuiTitre": "Trois cas de figure",
-      "pourQui": [
-        {
-          "titre": "L'entreprise qui se crée",
-          "detail": "Vous n'avez pas encore de local, ou vous ne voulez pas domicilier la société chez vous. La domiciliation lève l'obstacle sans engager un bail."
-        },
-        {
-          "titre": "L'activité sans bureau",
-          "detail": "Conseil, commerce, prestation de services : votre travail se fait chez le client. Il vous faut une adresse, pas des murs."
-        },
-        {
-          "titre": "L'entreprise venue d'ailleurs",
-          "detail": "Vous ouvrez au Cameroun depuis l'étranger ou depuis une autre région. Nous tenons l'adresse et relevons le courrier à votre place."
-        }
-      ],
-      "deroulementKicker": "Comment ça se passe",
-      "deroulementTitre": "De la signature à l'adresse utilisable",
-      "deroulement": [
-        {
-          "titre": "Vous choisissez la ville",
-          "detail": "Douala (Akwa ou Bercy), Yaoundé (Elig-Essono) ou Bafoussam (quartier Haoussa). L'adresse est celle de nos bureaux, pas une boîte postale."
-        },
-        {
-          "titre": "Nous établissons le contrat",
-          "detail": "C'est la pièce que le greffe exige pour inscrire le siège. Elle est prête sous 48 heures."
-        },
-        {
-          "titre": "L'adresse devient opposable",
-          "detail": "Vous l'utilisez sur vos statuts, vos factures et vos déclarations. Nous la confirmons à l'administration si elle le demande."
-        },
-        {
-          "titre": "Le courrier suit",
-          "detail": "Nous relevons, nous trions, et nous vous signalons tout de suite ce qui vient d'une administration. Le reste part selon la fréquence convenue."
-        }
-      ],
-      "tarifKicker": "Combien",
-      "tarifTitre": "180 000 FCFA pour douze mois",
-      "tarifDetail": "Tout compris : contrat, adresse, réception du courrier, signalement des plis administratifs et renouvellement sans frais de dossier. La réexpédition à l'étranger et l'usage prolongé des salles de réunion se facturent à part.",
-      "tarifAppel": "Souscrite en même temps que votre création, la domiciliation entre dans l'estimation en ligne."
     },
     "paie": {
       "kicker": "Paie déléguée",
@@ -895,7 +835,7 @@
           "titre": "Honoraires et paiement",
           "corps": [
             "Les honoraires sont ceux du devis accepté. Les frais officiels avancés par le cabinet pour le compte du client sont refacturés à l'euro près, sur justificatif.",
-            "Les abonnements de suivi comptable et de domiciliation se règlent selon la périodicité indiquée au devis."
+            "Les abonnements de suivi comptable se règlent selon la périodicité indiquée au devis."
           ]
         },
         {
@@ -942,5 +882,112 @@
     "prudence": "Si vous étiez en train d'envoyer un formulaire, vérifiez avant de recommencer : cette page ne sait pas dire si l'envoi a abouti.",
     "reference": "Référence à citer si vous appelez le cabinet",
     "reessayer": "Réessayer"
+  },
+  "carrieres": {
+    "kicker": "Nous rejoindre",
+    "titre": "Carrières au cabinet",
+    "detail": "Les postes ouverts au CGA Broad Range Consulting Group. Lisez les qualifications attendues, puis postulez avec votre CV.",
+    "aucune": "Aucun poste n'est ouvert pour l'instant. Revenez bientôt, ou écrivez-nous pour une candidature spontanée.",
+    "voir": "Lire l'offre et postuler",
+    "jusquau": "Candidatures jusqu'au",
+    "lePoste": "Le poste",
+    "qualifications": "Qualifications attendues",
+    "postuler": "Postuler",
+    "champNom": "Nom et prénom",
+    "champTel": "Téléphone ou WhatsApp",
+    "champMail": "Adresse électronique, facultative : vous y recevrez l'accusé de réception",
+    "champMessage": "Quelques mots sur votre motivation, facultatif",
+    "champCv": "Votre CV, en PDF (5 Mo au plus)",
+    "consentement": "J'accepte que le cabinet conserve ma candidature pour ce recrutement.",
+    "envoyer": "Envoyer ma candidature",
+    "envoi": "Envoi…",
+    "retour": "Tous les postes",
+    "contrats": {
+      "CDI": "CDI",
+      "CDD": "CDD",
+      "STAGE": "Stage",
+      "PRESTATION": "Prestation"
+    }
+  },
+  "application": {
+    "kicker": "Application mobile",
+    "titre": "Votre dossier dans la poche",
+    "detail": "Déposez vos factures d'une photo, suivez vos échéances et réglez par mobile money : l'espace adhérent, sur votre téléphone Android.",
+    "accueilTitre": "L'espace adhérent, sur votre téléphone",
+    "accueilDetail": "Une facture arrive sur WhatsApp ou par courriel : elle part au cabinet en deux gestes, depuis l'application.",
+    "accueilAction": "Découvrir l'application",
+    "atouts": {
+      "photo": "Une photo, une image de la galerie ou un scan PDF : la pièce part au cabinet",
+      "echeances": "Vos échéances, vos honoraires et vos règlements par mobile money",
+      "horsLigne": "Vos documents restent lisibles, même sans réseau"
+    },
+    "telechargement": {
+      "kicker": "Télécharger",
+      "titre": "Installez l'application",
+      "detail": "Elle est réservée aux adhérents du cabinet : vous vous y connectez avec les identifiants de votre espace client.",
+      "googlePlay": "Télécharger sur Google Play",
+      "android": "Télécharger pour Android",
+      "exigence": "Android {version} ou plus récent.",
+      "bientot": "Bientôt disponible au téléchargement.",
+      "enAttendant": "En attendant, votre chargé de clientèle vous envoie le lien d'installation sur demande, et votre espace client reste ouvert sur ce site.",
+      "etapes": {
+        "installer": "Installez l'application sur votre téléphone Android.",
+        "connecter": "Connectez-vous avec l'adresse et le mot de passe de votre espace client.",
+        "deposer": "Déposez votre première pièce : elle arrive au cabinet dans la minute."
+      },
+      "taille": "({mo} Mo)",
+      "wifi": "De préférence en Wi-Fi.",
+      "autresVersions": "Autres versions et vérification du fichier",
+      "invalide": "Si Android affiche « paquet non valide », le téléchargement a été interrompu : supprimez le fichier de vos Téléchargements et téléchargez-le de nouveau. Le bouton choisit la version de votre téléphone ; en cas de doute, prenez la version universelle.",
+      "empreinte": "Empreinte du fichier, pour vérifier qu'il est complet",
+      "roles": {
+        "arm64": "Téléphone récent (64 bits)",
+        "armv7": "Téléphone d'entrée de gamme (32 bits)",
+        "universel": "Version universelle, pour tous les téléphones"
+      }
+    },
+    "ecrans": {
+      "kicker": "Ses écrans",
+      "titre": "Ce que vous y faites",
+      "accueil": {
+        "titre": "Votre mois",
+        "detail": "Les pièces attendues, les retards et les documents déposés, en un coup d'œil.",
+        "alt": "Accueil de l'application : le mois de l'adhérent et trois chiffres"
+      },
+      "deposer": {
+        "titre": "Déposer une pièce",
+        "detail": "Photographier, choisir dans la galerie ou importer un scan PDF.",
+        "alt": "Les trois façons de déposer une pièce"
+      },
+      "echeances": {
+        "titre": "Vos échéances",
+        "detail": "Ce qui est dû, ce qui est en retard, et comment le régler.",
+        "alt": "Les échéances fiscales et sociales de l'adhérent"
+      },
+      "documents": {
+        "titre": "Vos documents",
+        "detail": "Les accusés de dépôt obtenus par le cabinet, à présenter à l'administration.",
+        "alt": "Les documents déposés par le cabinet"
+      }
+    },
+    "questions": {
+      "titre": "Questions fréquentes",
+      "compte": {
+        "q": "Faut-il un compte particulier ?",
+        "r": "Non : ce sont les identifiants de votre espace client. Vous les recevez par courriel dès que votre adhésion est réglée."
+      },
+      "iphone": {
+        "q": "Existe-t-elle sur iPhone ?",
+        "r": "Pas encore : elle est d'abord proposée sur Android. Sur iPhone, votre espace client s'ouvre depuis le navigateur, avec les mêmes fonctions."
+      },
+      "reseau": {
+        "q": "Et sans réseau ?",
+        "r": "Ce que vous avez déjà consulté reste lisible, avec l'heure de sa dernière mise à jour. Une pièce photographiée hors ligne attend sur le téléphone et part dès que le réseau revient."
+      },
+      "donnees": {
+        "q": "Mes données sont-elles protégées ?",
+        "r": "Elles circulent chiffrées entre votre téléphone et le cabinet, et ne sont visibles que de votre entreprise et de l'équipe qui suit votre dossier."
+      }
+    }
   }
 }

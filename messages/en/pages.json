@@ -8,9 +8,9 @@
     "piecesNote": "You will photograph them from your phone once your account is created. No need to prepare them before subscribing.",
     "pieces": [
       "A valid identity document for each partner and for the manager.",
-      "Proof of address less than three months old for the registered office.",
+      "The exact address of the future registered office (district, street, landmark): the lease will be signed in the company's name once it is created.",
       "Three proposed company names, in order of preference.",
-      "A location plan for the office, or the lease if there is one.",
+      "A location plan for the future office, and your articles of association or a draft if you already have one: otherwise, the firm drafts them.",
       "A criminal record extract for the manager, less than three months old."
     ],
     "faqKicker": "Frequently asked",
@@ -67,8 +67,6 @@
     "allerPlusLoin": "Would you like to go further?",
     "optSuivi": "Accounting and tax service, 12 months",
     "optSuiviDetail": "Bookkeeping, returns, document checks, membership of the approved centre",
-    "optDom": "Registered address, 12 months",
-    "optDomDetail": "Professional address, mail handling and forwarding",
     "votreEstimation": "Your estimate",
     "fraisOfficiels": "Official fees advanced",
     "nosHonoraires": "Our fees",
@@ -77,7 +75,7 @@
     "suiviComptable": "Accounting service",
     "souscrire": "Subscribe online",
     "devisWhatsapp": "Get this quote on WhatsApp",
-    "note": "Indicative estimate based on official rates in force. The final quote is confirmed after review of your project, with no file fee.",
+    "note": "Indicative estimate based on official rates in force. The final quote is confirmed after review of your project. A file processing fee may be requested when you submit your request: it is deducted from the final amount.",
     "semaines": "weeks",
     "nonRetenu": "not selected",
     "parMois": "12,500 FCFA per month",
@@ -101,8 +99,7 @@
       "rccmJournal": "Trade register, gazette and stamps",
       "notaire": "Notarised deed and contributions auditor",
       "majorationAssocies": "Partners above the legal minimum",
-      "honorairesBase": "Drafting of articles and file preparation",
-      "domiciliation": "Registered address, 12 months"
+      "honorairesBase": "Drafting of articles and file preparation"
     },
     "formes": {
       "ETS": "Sole trader",
@@ -147,7 +144,7 @@
     ],
     "formules": [
       {
-        "nom": "Flat-rate tax",
+        "nom": "General synthetic tax (IGS)",
         "cible": "Turnover up to 50 million FCFA",
         "prix": "12,500",
         "unite": "FCFA per month",
@@ -373,8 +370,8 @@
       },
       {
         "ville": "Yaoundé",
-        "adresse": "Elig-Essono",
-        "detail": "Exact address to be confirmed by the firm",
+        "adresse": "Poste centrale, montée Zoé",
+        "detail": "Firm office · call +237 233 42 48 47",
         "photo": "/images/agences/yaounde.jpg"
       },
       {
@@ -545,63 +542,6 @@
       "tarifTitre": "Un devis ferme, jamais une fourchette",
       "tarifDetail": "Le montant dépend de la démarche et de l'état du dossier : reconstituer deux exercices n'a rien à voir avec un renouvellement d'attestation. Nous chiffrons après avoir vu les pièces, et le devis ne bouge plus une fois accepté.",
       "tarifAppel": "Décrivez-nous votre démarche : le devis vous revient sous 48 heures ouvrées."
-    },
-    "domiciliation": {
-      "kicker": "Domiciliation commerciale",
-      "titre": "Une adresse professionnelle, et quelqu'un derrière",
-      "detail": "Votre siège social à Douala, Yaoundé ou Bafoussam, avec réception du courrier et signalement des plis administratifs — parce qu'une adresse où personne ne relève le courrier ne vaut rien.",
-      "action": "Domicilier mon entreprise",
-      "prestationsKicker": "Ce qui est compris",
-      "prestationsTitre": "Douze mois, tout compris",
-      "prestations": [
-        "Une adresse commerciale utilisable comme siège social, opposable à l'administration",
-        "Le contrat de domiciliation, exigé au registre du commerce",
-        "La réception de votre courrier et de vos colis",
-        "Le signalement immédiat de tout pli administratif — impôts, CNPS, greffe, huissier",
-        "La réexpédition selon la fréquence que vous choisissez, ou la mise à disposition au bureau",
-        "L'usage de nos salles de réunion pour recevoir un client, sur réservation",
-        "Le renouvellement annuel, sans frais de dossier"
-      ],
-      "pourQuiKicker": "Pour qui",
-      "pourQuiTitre": "Trois cas de figure",
-      "pourQui": [
-        {
-          "titre": "L'entreprise qui se crée",
-          "detail": "Vous n'avez pas encore de local, ou vous ne voulez pas domicilier la société chez vous. La domiciliation lève l'obstacle sans engager un bail."
-        },
-        {
-          "titre": "L'activité sans bureau",
-          "detail": "Conseil, commerce, prestation de services : votre travail se fait chez le client. Il vous faut une adresse, pas des murs."
-        },
-        {
-          "titre": "L'entreprise venue d'ailleurs",
-          "detail": "Vous ouvrez au Cameroun depuis l'étranger ou depuis une autre région. Nous tenons l'adresse et relevons le courrier à votre place."
-        }
-      ],
-      "deroulementKicker": "Comment ça se passe",
-      "deroulementTitre": "De la signature à l'adresse utilisable",
-      "deroulement": [
-        {
-          "titre": "Vous choisissez la ville",
-          "detail": "Douala (Akwa ou Bercy), Yaoundé (Elig-Essono) ou Bafoussam (quartier Haoussa). L'adresse est celle de nos bureaux, pas une boîte postale."
-        },
-        {
-          "titre": "Nous établissons le contrat",
-          "detail": "C'est la pièce que le greffe exige pour inscrire le siège. Elle est prête sous 48 heures."
-        },
-        {
-          "titre": "L'adresse devient opposable",
-          "detail": "Vous l'utilisez sur vos statuts, vos factures et vos déclarations. Nous la confirmons à l'administration si elle le demande."
-        },
-        {
-          "titre": "Le courrier suit",
-          "detail": "Nous relevons, nous trions, et nous vous signalons tout de suite ce qui vient d'une administration. Le reste part selon la fréquence convenue."
-        }
-      ],
-      "tarifKicker": "Combien",
-      "tarifTitre": "180 000 FCFA pour douze mois",
-      "tarifDetail": "Tout compris : contrat, adresse, réception du courrier, signalement des plis administratifs et renouvellement sans frais de dossier. La réexpédition à l'étranger et l'usage prolongé des salles de réunion se facturent à part.",
-      "tarifAppel": "Souscrite en même temps que votre création, la domiciliation entre dans l'estimation en ligne."
     },
     "paie": {
       "kicker": "Paie déléguée",
@@ -895,7 +835,7 @@
           "titre": "Honoraires et paiement",
           "corps": [
             "Les honoraires sont ceux du devis accepté. Les frais officiels avancés par le cabinet pour le compte du client sont refacturés à l'euro près, sur justificatif.",
-            "Les abonnements de suivi comptable et de domiciliation se règlent selon la périodicité indiquée au devis."
+            "Les abonnements de suivi comptable se règlent selon la périodicité indiquée au devis."
           ]
         },
         {
@@ -942,5 +882,112 @@
     "prudence": "If you were sending a form, check before starting over: this page cannot tell whether it went through.",
     "reference": "Reference to quote if you call the firm",
     "reessayer": "Try again"
+  },
+  "carrieres": {
+    "kicker": "Join us",
+    "titre": "Careers at the firm",
+    "detail": "Open positions at CGA Broad Range Consulting Group. Read the qualifications we expect, then apply with your CV.",
+    "aucune": "No position is open at the moment. Check back soon, or write to us for an unsolicited application.",
+    "voir": "Read the offer and apply",
+    "jusquau": "Applications until",
+    "lePoste": "The position",
+    "qualifications": "Expected qualifications",
+    "postuler": "Apply",
+    "champNom": "Full name",
+    "champTel": "Phone or WhatsApp",
+    "champMail": "Email address, optional: you will receive the acknowledgment there",
+    "champMessage": "A few words about your motivation, optional",
+    "champCv": "Your CV, as a PDF (5 MB max)",
+    "consentement": "I agree that the firm keeps my application for this recruitment.",
+    "envoyer": "Send my application",
+    "envoi": "Sending…",
+    "retour": "All positions",
+    "contrats": {
+      "CDI": "Permanent",
+      "CDD": "Fixed-term",
+      "STAGE": "Internship",
+      "PRESTATION": "Contract"
+    }
+  },
+  "application": {
+    "kicker": "Mobile app",
+    "titre": "Your file in your pocket",
+    "detail": "Send your invoices with a photo, follow your deadlines and pay by mobile money: the member area, on your Android phone.",
+    "accueilTitre": "The member area, on your phone",
+    "accueilDetail": "An invoice arrives on WhatsApp or by email: it reaches the firm in two taps, from the app.",
+    "accueilAction": "Discover the app",
+    "atouts": {
+      "photo": "A photo, a gallery image or a PDF scan: the document goes to the firm",
+      "echeances": "Your deadlines, your fees and your mobile money payments",
+      "horsLigne": "Your documents stay readable, even without a network"
+    },
+    "telechargement": {
+      "kicker": "Download",
+      "titre": "Install the app",
+      "detail": "It is reserved for the firm's members: you sign in with your client area credentials.",
+      "googlePlay": "Get it on Google Play",
+      "android": "Download for Android",
+      "exigence": "Android {version} or later.",
+      "bientot": "Available for download soon.",
+      "enAttendant": "In the meantime, your account manager sends you the installation link on request, and your client area remains open on this site.",
+      "etapes": {
+        "installer": "Install the app on your Android phone.",
+        "connecter": "Sign in with your client area email and password.",
+        "deposer": "Send your first document: it reaches the firm within a minute."
+      },
+      "taille": "({mo} MB)",
+      "wifi": "Preferably over Wi-Fi.",
+      "autresVersions": "Other versions and file check",
+      "invalide": "If Android says “package appears to be invalid”, the download was interrupted: delete the file from your Downloads and download it again. The button picks your phone's version; if in doubt, take the universal version.",
+      "empreinte": "File fingerprint, to check it is complete",
+      "roles": {
+        "arm64": "Recent phone (64-bit)",
+        "armv7": "Entry-level phone (32-bit)",
+        "universel": "Universal version, for every phone"
+      }
+    },
+    "ecrans": {
+      "kicker": "Its screens",
+      "titre": "What you do with it",
+      "accueil": {
+        "titre": "Your month",
+        "detail": "Expected documents, overdue items and filed documents, at a glance.",
+        "alt": "App home: the member's month and three figures"
+      },
+      "deposer": {
+        "titre": "Send a document",
+        "detail": "Take a photo, pick from the gallery or import a PDF scan.",
+        "alt": "The three ways to send a document"
+      },
+      "echeances": {
+        "titre": "Your deadlines",
+        "detail": "What is due, what is overdue, and how to pay it.",
+        "alt": "The member's tax and social deadlines"
+      },
+      "documents": {
+        "titre": "Your documents",
+        "detail": "The filing receipts obtained by the firm, to show the administration.",
+        "alt": "Documents filed by the firm"
+      }
+    },
+    "questions": {
+      "titre": "Frequently asked questions",
+      "compte": {
+        "q": "Do I need a separate account?",
+        "r": "No: these are your client area credentials. You receive them by email as soon as your membership is paid."
+      },
+      "iphone": {
+        "q": "Is it available on iPhone?",
+        "r": "Not yet: it is first offered on Android. On iPhone, your client area opens in the browser, with the same features."
+      },
+      "reseau": {
+        "q": "What about without a network?",
+        "r": "What you have already viewed stays readable, with the time of its last update. A document photographed offline waits on the phone and leaves as soon as the network is back."
+      },
+      "donnees": {
+        "q": "Is my data protected?",
+        "r": "It travels encrypted between your phone and the firm, and is visible only to your company and the team handling your file."
+      }
+    }
   }
 }

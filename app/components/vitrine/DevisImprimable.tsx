@@ -43,20 +43,16 @@ export function DevisImprimable({
   capital,
   associes,
   ville,
-  domiciliation,
   suivi,
   estimation,
-  fraisDomiciliation,
   suiviMensuel,
 }: {
   forme: FormeJuridique;
   capital: number;
   associes: number;
   ville: string;
-  domiciliation: boolean;
   suivi: boolean;
   estimation: Estimation;
-  fraisDomiciliation: number;
   suiviMensuel: number;
 }) {
   const t = useTranslations("pages.estimation");
@@ -181,12 +177,6 @@ export function DevisImprimable({
                   <td className="tabulaire devis__montant">
                     {montantFcfa(estimation.majorationAssocies)}
                   </td>
-                </tr>
-              )}
-              {domiciliation && (
-                <tr>
-                  <td>{t("lignes.domiciliation")}</td>
-                  <td className="tabulaire devis__montant">{montantFcfa(fraisDomiciliation)}</td>
                 </tr>
               )}
               <tr className="devis__sous-total">

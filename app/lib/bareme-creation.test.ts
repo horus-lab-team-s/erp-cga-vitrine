@@ -1,7 +1,6 @@
 import { describe, expect, it } from "vitest";
 
 import {
-  DOMICILIATION,
   estimer,
   FORMES,
   type FormeJuridique,
@@ -41,7 +40,6 @@ function estimationNue(code: string, ajustements: Partial<Parameters<typeof esti
     capital: f.capitalReference,
     associes: f.associesMin,
     ville: "Douala",
-    domiciliation: false,
     ...ajustements,
   });
 }
@@ -174,23 +172,11 @@ describe("Le total et sa composition", () => {
     expect(e.partOfficiels).toBeGreaterThan(50);
   });
 
-  it("range la domiciliation dans les honoraires, pas dans les frais officiels", () => {
-    const sans = estimationNue("SARL");
-    const avec = estimationNue("SARL", { domiciliation: true });
-
-    // C'est une prestation du cabinet. La compter en frais officiels ferait
-    // croire à une taxe.
-    expect(avec.totalOfficiels).toBe(sans.totalOfficiels);
-    expect(avec.totalHonoraires - sans.totalHonoraires).toBe(DOMICILIATION);
-    expect(avec.domiciliation).toBe(DOMICILIATION);
-  });
-
-  it("reste cohérent sur une SA à gros capital, avec associés et domiciliation", () => {
+  it("reste cohérent sur une SA à gros capital, avec associés", () => {
     const e = estimationNue("SA", {
       capital: 50_000_000,
       associes: 4,
       ville: "Garoua",
-      domiciliation: true,
     });
     const f = forme("SA");
 
@@ -198,7 +184,7 @@ describe("Le total et sa composition", () => {
     expect(e.majorationCapital).toBe(160_000);
     expect(e.majorationAssocies).toBe(2 * 15_000);
     expect(e.totalOfficiels).toBe(f.lignes.reduce((s, l) => s + l.montant, 0) + 160_000);
-    expect(e.totalHonoraires).toBe(f.honoraires + 30_000 + DOMICILIATION);
+    expect(e.totalHonoraires).toBe(f.honoraires + 30_000);
     expect(e.total).toBe(e.totalOfficiels + e.totalHonoraires);
     expect(e.semaines).toBe(f.semaines + 2);
   });
